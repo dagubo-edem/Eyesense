@@ -1,0 +1,11 @@
+# Eyesense is a static, single-page site with no build step:
+# all styles and scripts load from CDNs, so the repo root is published as-is.
+[build]
+  publish = "."
+  command = ""
+
+# The landing page isn't named index.html, so serve it at the site root.
+[[redirects]]
+  from = "/"
+  to = "/eyesense_smart_sensory_band.html"
+  status = 200
